@@ -1,0 +1,1 @@
+**Swap Color** is important, due to many difference on how model were converted amongs modders and game the setting is not bulletproof, so you need to manually set this setting during export if color looks innacurate in game (bgr color instead of rgb).
