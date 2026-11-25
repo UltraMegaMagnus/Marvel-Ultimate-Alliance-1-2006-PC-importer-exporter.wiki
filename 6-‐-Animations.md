@@ -6,3 +6,6 @@ Clamp: Play one time from point A to point B and stop.
 Extract Motion: Enable notable travel movement (check if Motion bone moves noticeably).
 
 Force Sample: Bake all keys?
+
+Don't forget to set frame range before export:
+<img width="427" height="448" alt="blender_ml6qJAAMcs" src="https://github.com/user-attachments/assets/930e160e-fb45-48e2-950c-1126d69f4d25" />
