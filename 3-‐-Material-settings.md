@@ -14,8 +14,10 @@ No Alpha:
 <img width="750" height="630" alt="blender_Bswr2kY34w" src="https://github.com/user-attachments/assets/95bf5031-f694-4ae4-bf51-b8a435767456" />
 
 Alpha 6:
+<img width="685" height="696" alt="blender_hPBW2Npbdf" src="https://github.com/user-attachments/assets/db7fe135-3643-4f17-a946-32553564453d" />
 
 Alpha 4:
+<img width="640" height="662" alt="blender_Ccwkhhcvdw" src="https://github.com/user-attachments/assets/13a5293e-86f4-4e09-880e-d25eca60e87d" />
 
 The following are cubemap settings (Reflective armor like Iron Man, Silver Surfer):
 <img width="300" height="463" alt="blender_2ZuO3ArS9h" src="https://github.com/user-attachments/assets/87dfdcff-e7e6-405e-b3c8-2f5446d6f6be" />
