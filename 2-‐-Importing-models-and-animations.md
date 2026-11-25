@@ -1,6 +1,7 @@
 **Importing Model.**
 Import any model.
 https://www.youtube.com/watch?v=ob1Z3EC71NU
+**Swap Color** is important, due to many difference on how model were converted amongs modders and game the setting is not bulletproof, so you need to manually this setting during import if color looks innacurate (bgr color instead of rgb).
 
 I**mporting Animations**
 To import animation, you must have imported first a model, then select its armature (usually ActorRoot), then import animation:
