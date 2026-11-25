@@ -14,6 +14,3 @@ By default the import are like that, that is the expected game behavior, if you 
 If you want to have Bip01 animated like how normal game do, tick "Transfer Motion to Bip01".
 The other settings are made to import animation to converted model with different skeleton, this is useful to test deformation and posing mannequin:
 <img width="518" height="87" alt="blender_WnSqi6bf9w" src="https://github.com/user-attachments/assets/fec59386-bbc9-4445-abd4-f1479e95d7a2" />
-
-
-Press N to show the N-Panel (the right sidebar with many addon label)
