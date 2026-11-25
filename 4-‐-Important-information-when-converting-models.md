@@ -1,5 +1,5 @@
 - The **Rest Pose** is what the exporter takes into account when exporting, not the Pose Mode
-- Any geometry with bone weights will be exported. To export a model without bone weights, you must remove the bones first.
+- Any geometry with bone weights will be exported or material that had geometry with bone weight. To export a model without bone weights, you must remove the bones first, then it should have a unique material not shared by a model with bone weight.
 - The 4-weight per vertex rule limits each vertex to four influencing bones, meaning you cannot weight one vertex with more than 4 bones or in game that vertex will look very bad (usually pointing to origin).
 
 Foot looks weird???
