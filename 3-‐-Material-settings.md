@@ -19,6 +19,11 @@ Alpha 6:
 Alpha 4:
 <img width="640" height="662" alt="blender_Ccwkhhcvdw" src="https://github.com/user-attachments/assets/13a5293e-86f4-4e09-880e-d25eca60e87d" />
 
+Normal:
+Important note, MUA1 2006 PC version don't have usual standard normal texture (the PURPLE looking one that is very common), they instead pack them into a GREEN normal looking, the addon when IMPORTING any .igb already converts the GREEN looking texture into the PURPLE one in Blender, but when you EXPORT a model, it will be converted to GREEN normal.
+For short, when you want to edit, add a custom normal, you must have PURPLE looking one, since the export will then convert it to GREEN.
+
+
 The following are cubemap settings (Reflective armor like Iron Man, Silver Surfer):
 <img width="300" height="463" alt="blender_2ZuO3ArS9h" src="https://github.com/user-attachments/assets/87dfdcff-e7e6-405e-b3c8-2f5446d6f6be" />
 Material reflectance seems to be the intensity of the env
