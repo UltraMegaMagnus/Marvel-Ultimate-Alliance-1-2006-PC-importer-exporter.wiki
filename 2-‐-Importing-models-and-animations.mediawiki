@@ -1,10 +1,10 @@
 **Importing Model.**
 Import any model.
 https://www.youtube.com/watch?v=ob1Z3EC71NU
-**Swap Color** is important, due to many difference on how model were converted amongs modders and game the setting is not bulletproof, so you need to manually set this setting during import if color looks innacurate in Blender (bgr color instead of rgb).
+**Swap Color** is important, due to many difference on how model were converted amongs modders and games the default setting is not bulletproof, so you need to test and trial to know if you need to use that feature to get color right in Blender, if the colors come up wrong, close Blender, then import the model again but this time enable "Swap Color".
 
-I**mporting Animations**
-To import animation, you must have imported first a model, then select its armature (usually ActorRoot), then import animation:
+**Importing Animations**
+To import animation, you must have imported first a model, then select its armature (usually "ActorRoot" or "Bip01"), then import animation:
 https://www.youtube.com/watch?v=2diE1NXCNJ0
 
 **Explanation of settings**
