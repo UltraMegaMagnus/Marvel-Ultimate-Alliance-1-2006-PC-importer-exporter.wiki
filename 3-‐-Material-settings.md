@@ -32,10 +32,12 @@ For short, when you want to edit, add a custom normal, you must have PURPLE look
 The following are cubemap settings (Reflective armor like Iron Man, Silver Surfer):
 
 <img width="300" height="463" alt="blender_2ZuO3ArS9h" src="https://github.com/user-attachments/assets/87dfdcff-e7e6-405e-b3c8-2f5446d6f6be" />
+
 Material reflectance seems to be the intensity of the env
 
 **Material Mode** is usually for UI model, you can ignore most of the time.
-TextureMatrixState is to enable UV animation (if any), you can ignore most of the time.
+
+**TextureMatrixState** is to enable UV animation (if any), you can ignore most of the time.
 
 **Collidable**, if you want to export collision, you must enable this.
 
