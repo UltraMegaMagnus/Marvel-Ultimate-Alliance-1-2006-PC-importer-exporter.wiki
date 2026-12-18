@@ -1,4 +1,4 @@
-Blender 4.5 (Might work on later version)
+Blender 4.5, you must not use version 5.XX or animation feature won't work.
 https://www.blender.org/releases/4-5/
 
 The addon:
