@@ -4,6 +4,16 @@
 
 <img width="286" height="215" alt="blender_faFXIZi4Ai" src="https://github.com/user-attachments/assets/fdeb4372-bf87-44da-9e15-cff41b53b2ef" />
 
+Here you can export and choose the targeted game and the model type, Actor is for skin, model for anything without skeleton and mannequin is self-explanatory.
+
+https://github.com/user-attachments/assets/2c33694d-9b55-489f-9397-ed8b9863410b
+
+Skin ID:
+
+<img width="289" height="479" alt="blender_JCVPGa5ydj" src="https://github.com/user-attachments/assets/37baee8f-d28b-4712-80ec-8ce80835a437" />
+
+This is the internal number of Actor (skins), this is checked in game by characters having a skin swapping powers, such as Human Torch, Emma Frost or Arcade Bot, if you don't input any internal number, it will put a default value 0000, you can then edit this with Alchemy or just edit the number directly before exporting.
+
 "Bounding Box"
 It's likely an invisible 3D box wrapped around the model that tells the game where the character is and how much space it takes up, leave default setting for that, the exact usage in game is unclear.
 MUA1 skins doesn't use it, XML2 skins do, all models uses it, no matter the game.
