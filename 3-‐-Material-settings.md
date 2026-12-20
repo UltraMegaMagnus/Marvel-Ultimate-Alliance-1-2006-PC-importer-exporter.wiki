@@ -12,7 +12,7 @@ What should be always default for skins:
 
 <img width="289" height="806" alt="blender_kiE11raazW" src="https://github.com/user-attachments/assets/bc61f59a-b1ce-4a9c-b0a7-6640c1201e33" />
 
-**Global Color State is a big one, it must be enabled to all material so model don't stay black while being affected by status effect.**
+**Global Color State is a big one, it must be enabled to all materials so model don't stay black while being affected by status effect, note that you must not "Vertex color enabled at same time" or it won't work.**
 
 **Blend** for Lightsaber
 
