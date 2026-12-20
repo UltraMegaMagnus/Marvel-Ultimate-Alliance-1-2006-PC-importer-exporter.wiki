@@ -1,5 +1,11 @@
-Press N to show the N-Panel (the right sidebar with many addon label)
-https://www.youtube.com/watch?v=brMVcALriEE
+Materials are in the "Appearance" tab from the N-panel:
+
+https://github.com/user-attachments/assets/c09e8bff-89ff-409a-9063-34d4ffc10ddf
+
+Then you will see "Alchemy Object Property" and "Alchemy Shader" sections, the first one of for object properties such as collision, culling, the second one is materials settings which will be covered in this page.
+You'll see a list of available materials to choose from. Be sure to convert your material to an Alchemy Shader so you can edit it properly, you'll see a conversion option for any import that are not vanilla. (Note: Any new materials you create in the Shading tab will automatically appear in this list.)
+
+https://github.com/user-attachments/assets/4bd1ec66-6d65-4aee-ad33-a29d61c67aee
 
 **Material settings**
 What should be always default for skins:
@@ -24,9 +30,9 @@ Alpha 4:
 
 <img width="640" height="662" alt="blender_Ccwkhhcvdw" src="https://github.com/user-attachments/assets/13a5293e-86f4-4e09-880e-d25eca60e87d" />
 
-Normal:
-Important note, MUA1 2006 PC version don't have usual standard normal texture (the PURPLE looking one that is very common), they instead pack them into a GREEN normal looking, the addon when IMPORTING any .igb already converts the GREEN looking texture into the PURPLE one in Blender, but when you EXPORT a model, it will be converted to GREEN normal.
-For short, when you want to edit, add a custom normal, you must have PURPLE looking one, since the export will then convert it to GREEN.
+**Normal:**
+Important note, MUA1 2006 PC version don't have usual standard normal texture (the PURPLE looking one that is very common), they instead pack them into a GREEN normal looking, the addon when IMPORTING any .igb already converts the GREEN looking texture into PURPLE in Blender, but when you EXPORT a model, it will be converted to GREEN normal.
+For short, when you want to edit, add a custom normal, you must have a PURPLE one, since the export will then convert it to GREEN.
 
 
 The following are cubemap settings (Reflective armor like Iron Man, Silver Surfer):
@@ -39,7 +45,7 @@ Material reflectance seems to be the intensity of the env
 
 **TextureMatrixState** is to enable UV animation (if any), you can ignore most of the time.
 
-**Collidable**, if you want to export collision, you must enable this.
+**Collidable**, if you want to export collision, you must enable this, this is not used for Actor (skin), mannequin, it's mostly used for models, props in map, such as object you can hold, break, collide into in game.
 
-**Others settings** 
+**Other settings** 
 They are rare so not tested thoroughly by modders.
