@@ -14,7 +14,8 @@ What should be always default for skins:
 
 **Global Color State is a big one, it must be enabled to all materials so model don't stay black while being affected by status effect, note that you must not "Vertex color enabled at same time" or it won't work.**
 
-**Blend** for Lightsaber
+**Blend** 
+Mess around with it, you probably need transparency, it's used for Psylocke's Blade, Lightsabers and object simulating light rays.
 
 **Alpha** for transparency
 Your texture must have alpha or it won't work, try the two setting to see difference:
