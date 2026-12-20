@@ -6,7 +6,7 @@
 
 Here you can export and choose the targeted game and the model type, Actor is for skin, model for anything without skeleton and mannequin is self-explanatory.
 
-https://github.com/user-attachments/assets/2c33694d-9b55-489f-9397-ed8b9863410b
+https://github.com/user-attachments/assets/8cc794ce-7370-4a3e-9329-de1cf0c96c53
 
 Skin ID:
 
