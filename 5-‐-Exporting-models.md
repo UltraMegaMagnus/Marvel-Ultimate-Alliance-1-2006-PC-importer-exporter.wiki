@@ -1,3 +1,7 @@
+**Importing Model**
+
+Press "N" in your keyboard to open the N-Panel which is the sidebar with addon labed in sideway text, look for the "Alchemy" one, then go to the "Export" tab.
+
 **Swap Color** is important, the export will take into account the color displayed in Blender, enabling this option swaps the red and blue channels.
 
 **Actor (skins)**:
