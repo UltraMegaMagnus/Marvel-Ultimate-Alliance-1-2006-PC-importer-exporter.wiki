@@ -2,6 +2,8 @@
 
 Press "N" in your keyboard to open the N-Panel which is the sidebar with addon labed in sideway text, look for the "Alchemy" one:
 
+https://github.com/user-attachments/assets/de2cfe8a-6979-4e50-b0a7-f12a70c3c788
+
 Pick a skin file .igb:
 https://www.youtube.com/watch?v=ob1Z3EC71NU
 **Swap Color** is important, due to many difference on how model were converted amongs modders and games the default setting is not bulletproof, so you need to test and trial to know if you need to use that feature to get color right in Blender, if the colors come up wrong, close Blender, then import the model again but this time enable "Swap Color".
