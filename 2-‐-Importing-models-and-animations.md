@@ -2,18 +2,19 @@
 
 Press "N" in your keyboard to open the N-Panel which is the sidebar with addon labed in sideway text, look for the "Alchemy" one:
 
-https://github.com/user-attachments/assets/de2cfe8a-6979-4e50-b0a7-f12a70c3c788
+https://github.com/user-attachments/assets/d0c0017a-67d5-45f8-b93f-bd9de2b0706e
 
 Pick a skin file, model or mannequin .igb:
 
-https://github.com/user-attachments/assets/0514c07c-e759-4229-bbc0-b66dff4e9ef6
+https://github.com/user-attachments/assets/7ee38171-87a3-416d-9734-4f7768f64235
 
 **Swap Color** is important, due to many difference on how model were converted amongs modders and games the default setting is not bulletproof, so you need to test and trial to know if you need to use that feature to get color right in Blender, if the colors come up wrong, close Blender, then import the model again but this time enable "Swap Color".
 
 **Importing Animations**
 
 To import animation, you must have imported first a model, then select its armature (usually "ActorRoot" or "Bip01"), then import animation:
-https://www.youtube.com/watch?v=2diE1NXCNJ0
+
+https://github.com/user-attachments/assets/f5e0eab7-4158-4f25-ae01-388f98944541
 
 **Explanation of settings**
 MUA don't have forward and back movement (travel movement) build into the root bone (Bip01), instead it is put into the "Motion" bone.
