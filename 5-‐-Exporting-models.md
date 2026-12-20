@@ -1,4 +1,4 @@
-**Importing Model**
+**Exporting Model**
 
 Press "N" in your keyboard to open the N-Panel which is the sidebar with addon labed in sideway text, look for the "Alchemy" one, then go to the "Export" tab.
 
