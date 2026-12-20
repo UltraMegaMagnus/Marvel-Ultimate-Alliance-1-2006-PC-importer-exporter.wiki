@@ -17,6 +17,8 @@ What should be always default for skins:
 **Blend** 
 Mess around with it, you probably need transparency, it's used for Psylocke's Blade, Lightsabers and object simulating light rays.
 
+https://github.com/user-attachments/assets/595f2bee-fd55-42af-bc8e-16ea7674797f
+
 **Alpha** for transparency
 Your texture must have alpha or it won't work, try the two setting to see difference:
 No Alpha:
@@ -35,8 +37,9 @@ Alpha 4:
 Important note, MUA1 2006 PC version don't have usual standard normal texture (the PURPLE looking one that is very common), they instead pack them into a GREEN normal looking, the addon when IMPORTING any .igb already converts the GREEN looking texture into PURPLE in Blender, but when you EXPORT a model, it will be converted to GREEN normal.
 For short, when you want to edit, add a custom normal, you must have a PURPLE one, since the export will then convert it to GREEN.
 
+**Cubemaps:**
 
-The following are cubemap settings (Reflective armor like Iron Man, Silver Surfer):
+It's used for environnement textures (Reflective armor like Iron Man, Silver Surfer, if you are unsure import one skin from Iron Man to understand it):
 
 <img width="300" height="463" alt="blender_2ZuO3ArS9h" src="https://github.com/user-attachments/assets/87dfdcff-e7e6-405e-b3c8-2f5446d6f6be" />
 
