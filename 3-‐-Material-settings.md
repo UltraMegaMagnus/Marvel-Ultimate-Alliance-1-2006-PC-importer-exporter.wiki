@@ -7,15 +7,16 @@ You'll see a list of available materials to choose from. Be sure to convert your
 
 https://github.com/user-attachments/assets/4bd1ec66-6d65-4aee-ad33-a29d61c67aee
 
-**Material settings**
+**Material settings:**
 What should be always default for skins:
 
 <img width="289" height="806" alt="blender_kiE11raazW" src="https://github.com/user-attachments/assets/bc61f59a-b1ce-4a9c-b0a7-6640c1201e33" />
 
-**Global Color State is a big one, it must be enabled to all materials so model don't stay black while being affected by status effect, note that you must not "Vertex color enabled at same time" or it won't work.**
+**Global Color State**
+This is important, it must be enabled to all materials so model don't stay black while being affected by status effect, note that you must not "Vertex color enabled at same time" or it won't work.**
 
-**Blend** 
-Mess around with it, you probably need transparency, it's used for Psylocke's Blade, Lightsabers and object simulating light rays.
+**Blend:** 
+Mess around with it, you probably need transparency in the texture, it's used for Psylocke's blades, Lightsabers and objects simulating light rays.
 
 https://github.com/user-attachments/assets/595f2bee-fd55-42af-bc8e-16ea7674797f
 
@@ -37,21 +38,41 @@ Alpha 4:
 Important note, MUA1 2006 PC version don't have usual standard normal texture (the PURPLE looking one that is very common), they instead pack them into a GREEN normal looking, the addon when IMPORTING any .igb already converts the GREEN looking texture into PURPLE in Blender, but when you EXPORT a model, it will be converted to GREEN normal.
 For short, when you want to edit, add a custom normal, you must have a PURPLE one, since the export will then convert it to GREEN.
 
+**Enable Lightning:**
+By default it's on, disable if you want full brightness, useful for cell-shading, outlines.
+
+**Colors Settings:**
+You can leave these alone unless you want to mess around with it
+
+<img width="289" height="176" alt="blender_7Dr7MJClTF" src="https://github.com/user-attachments/assets/b93eba2e-ae71-489c-896f-22cfde47e4a3" />
+
+**Textures Stages:**
+Used for animated textures, the usage is unclear, leave this alone.
+
+**Adding/Removing textures**
+It's simple pick a texture to add or click the cross to remove a texture:
+
+https://github.com/user-attachments/assets/8b23204d-d8fb-4829-97b7-1a79c1169a69
+
 **Cubemaps:**
 
 It's used for environnement textures (Reflective armor like Iron Man, Silver Surfer, if you are unsure import one skin from Iron Man to understand it):
 
 <img width="300" height="463" alt="blender_2ZuO3ArS9h" src="https://github.com/user-attachments/assets/87dfdcff-e7e6-405e-b3c8-2f5446d6f6be" />
 
-**Material reflectance** seems to be the intensity of the env
+**Material reflectance:** 
+Seems to be the intensity of the env.
 
-**Material Mode** is usually for UI model, you can ignore most of the time.
+**Material Mode:** 
+It's usually for UI model, you can leave this alone pretty much all the time.
 
-**TextureMatrixState** is to enable UV animation (if any), it's rarely used, you can ignore this most of the time.
+**TextureMatrixState:** 
+It's to enable UV animation (if any), it's rarely used, you can ignore this most of the time.
 
 https://github.com/user-attachments/assets/cc86d5ef-6f67-4e75-a923-1700e9d21856
 
-**Collidable**, if you want to export collision, you must enable this, this is not used for Actor (skin), mannequin, it's mostly used for models, props in map, such as object you can hold, break, collide into in game.
+**Collidable:**
+If you want to export collision, you must enable this, this is not used for Actor (skin), mannequin, it's mostly used for models, props in map, such as object you can hold, break, collide into in game.
 
-**Other settings** 
+**Other settings:** 
 They are rare so not tested thoroughly by modders.
