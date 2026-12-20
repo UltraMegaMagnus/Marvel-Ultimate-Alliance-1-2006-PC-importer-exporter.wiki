@@ -4,8 +4,11 @@
 
 <img width="286" height="215" alt="blender_faFXIZi4Ai" src="https://github.com/user-attachments/assets/fdeb4372-bf87-44da-9e15-cff41b53b2ef" />
 
+"Bounding Box"
+It's likely an invisible 3D box wrapped around the model that tells the game where the character is and how much space it takes up, leave default setting for that, the exact usage in game is unclear.
+MUA1 skins doesn't use it, XML2 skins do, all models uses it, no matter the game.
 
-**Generate mipmap **
+**Generate mipmap**
 Mipmap generation creates smaller, softer copies of a texture so distant objects look smooth and load faster without flickering, it's up to you, this helps greatly if the texture look jagged in game.
 
 **Export Animation** 
