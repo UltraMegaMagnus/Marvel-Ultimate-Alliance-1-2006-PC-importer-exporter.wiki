@@ -3,7 +3,7 @@ Materials are in the "Appearance" tab from the N-panel:
 https://github.com/user-attachments/assets/c09e8bff-89ff-409a-9063-34d4ffc10ddf
 
 Then you will see "Alchemy Object Property" and "Alchemy Shader" sections, the first one of for object properties such as collision, culling, the second one is materials settings which will be covered in this page.
-You'll see a list of available materials to choose from. Be sure to convert your material to an Alchemy Shader so you can edit it properly, you'll see a conversion option for any import that are not vanilla. (Note: Any new materials you create in the Shading tab will automatically appear in this list.)
+You'll see a list of available materials to choose from. Be sure to convert your material to an Alchemy Shader so you can edit it properly, you'll see a conversion option (Make Alchemy Material) for any import that are not vanilla. (Note: Any new materials you create in the Shading tab will automatically appear in this list.)
 
 https://github.com/user-attachments/assets/4bd1ec66-6d65-4aee-ad33-a29d61c67aee
 
@@ -16,7 +16,7 @@ What should be always default for skins:
 This is important, it must be enabled to all materials so model don't stay black while being affected by status effect, note that you must not "Vertex color enabled at same time" or it won't work.**
 
 **Blend:** 
-Mess around with it, you probably need transparency in the texture, it's used for Psylocke's blades, Lightsabers and objects simulating light rays.
+Mess around with it, you probably need transparency in the texture, it's used for Psylocke's blades, vegetations, lightsabers and objects simulating light rays.
 
 https://github.com/user-attachments/assets/595f2bee-fd55-42af-bc8e-16ea7674797f
 
@@ -34,10 +34,6 @@ Alpha 4:
 
 <img width="640" height="662" alt="blender_Ccwkhhcvdw" src="https://github.com/user-attachments/assets/13a5293e-86f4-4e09-880e-d25eca60e87d" />
 
-**Normal:**
-Important note, MUA1 2006 PC version don't have usual standard normal texture (the PURPLE looking one that is very common), they instead pack them into a GREEN normal looking, the addon when IMPORTING any .igb already converts the GREEN looking texture into PURPLE in Blender, but when you EXPORT a model, it will be converted to GREEN normal.
-For short, when you want to edit, add a custom normal, you must have a PURPLE one, since the export will then convert it to GREEN.
-
 **Enable Lightning:**
 By default it's on, disable if you want full brightness, useful for cell-shading, outlines.
 
@@ -53,6 +49,10 @@ Used for animated textures, the usage is unclear, leave this alone.
 It's simple pick a texture to add or click the cross to remove a texture:
 
 https://github.com/user-attachments/assets/8b23204d-d8fb-4829-97b7-1a79c1169a69
+
+**Normal:**
+Important note, MUA1 2006 PC version don't have usual standard normal texture (the PURPLE looking one that is very common), they instead pack them into a GREEN normal looking, the addon when IMPORTING any .igb already converts the GREEN looking texture into PURPLE in Blender, but when you EXPORT a model, it will be converted to GREEN normal.
+For short, when you want to edit, add a custom normal, you must have a PURPLE one, since the export will then convert it to GREEN.
 
 **Cubemaps:**
 
