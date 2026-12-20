@@ -43,11 +43,13 @@ It's used for environnement textures (Reflective armor like Iron Man, Silver Sur
 
 <img width="300" height="463" alt="blender_2ZuO3ArS9h" src="https://github.com/user-attachments/assets/87dfdcff-e7e6-405e-b3c8-2f5446d6f6be" />
 
-Material reflectance seems to be the intensity of the env
+**Material reflectance** seems to be the intensity of the env
 
 **Material Mode** is usually for UI model, you can ignore most of the time.
 
-**TextureMatrixState** is to enable UV animation (if any), you can ignore most of the time.
+**TextureMatrixState** is to enable UV animation (if any), it's rarely used, you can ignore this most of the time.
+
+https://github.com/user-attachments/assets/cc86d5ef-6f67-4e75-a923-1700e9d21856
 
 **Collidable**, if you want to export collision, you must enable this, this is not used for Actor (skin), mannequin, it's mostly used for models, props in map, such as object you can hold, break, collide into in game.
 
