@@ -8,3 +8,5 @@
 
 - About filesize, do optimize your textures, polycount, the filesize is a good reference to know if the game can handle it, above 10mb, the .igb will affect negatively performance for PC version.
 Note that XML1 Xbox and MUA2 Wii have limited filesize, polycount, texture size compared to PC version.
+
+-About backface culling and outline, PSP, Wii version uses single weight instead or blend weight, for short I suspect this is the reason backface culling is not working for PSP, WII export currently or it's a bug from exporter.
